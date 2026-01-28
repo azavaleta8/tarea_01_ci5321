@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarea 01</title>
+  <style>
+    body {
+      margin: 0;
+      background: #1b1e2b;
+      font-family: sans-serif;
+      color: white;
+    }
+
+    nav {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    span {
+      color: #666;
+      font-size: 0.9em;
+      margin-right: 8px;
+    }
+
+    button {
+      cursor: pointer;
+      padding: 6px 10px;
+      margin-right: 2px;
+      border: none;
+      background: transparent;
+      font-weight: 600;
+      color: #777;
+      transition: color 0.2s ease;
+      font-size: 14px;
+    }
+
+    button:hover {
+      color: #aaa;
+    }
+
+    button.active {
+      color: #fff;
+    }
+
+    #canvas-container {
+      width: 100vw;
+      height: 100vh;
+      display: block;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <button id="btn-webgl2" onclick="loadMode('webgl2')">WebGL 2</button>
+    <button id="btn-twgl" onclick="loadMode('twgl')">TWGL</button>
+    <button id="btn-three" onclick="loadMode('three')">Three.js</button>
+  </nav>
+  <div id="canvas-container"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
